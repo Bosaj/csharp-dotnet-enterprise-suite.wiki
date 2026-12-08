@@ -1,5 +1,7 @@
 # Welcome to the ENIAD C# & .NET Academic Project Wiki 🚀
 
+**Live showcase:** <https://bosaj.github.io/csharp-dotnet-enterprise-suite/> (README and notebooks rendered on GitHub Pages)
+
 Welcome to the official documentation wiki for **`eniad-csharp-dotnet-academic-project`**.
 
 ## 📌 Project Overview
